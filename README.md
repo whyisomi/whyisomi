@@ -13,6 +13,7 @@
 | [pass-meter](https://github.com/whyisomi/pass-meter) | Веб-проверка пароля (TypeScript): энтропия в браузере + сверка с HIBP по k-anonymity, GitHub Pages |
 | [file-integrity](https://github.com/whyisomi/file-integrity) | Контроль целостности файлов по SHA-256: базовая линия, детект изменений, алерты в лог и Telegram |
 | [honeypot](https://github.com/whyisomi/honeypot) | Фейковый HTTP/SSH-приёмник: сбор попыток входа и сканирования в JSONL-лог без паролей в открытом виде |
+| [phishing-checker](https://github.com/whyisomi/phishing-checker) | Анализ URL на признаки фишинга: тайпосквоттинг, редиректы, TLS и сигналы страницы, риск-скор 0–100 |
 
 #### Стек и интересы
 
