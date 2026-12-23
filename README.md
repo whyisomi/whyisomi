@@ -10,6 +10,7 @@
 | [secret-scanner](https://github.com/whyisomi/secret-scanner) | Поиск случайно закоммиченных ключей и токенов в коде и git-истории, маскировка секретов, exit-код для CI |
 | [host-monitor](https://github.com/whyisomi/host-monitor) | Фоновый мониторинг хостов: порты, HTTP-статус, срок TLS-сертификата; алерты в лог и Telegram |
 | [siem-lite](https://github.com/whyisomi/siem-lite) | Мини-SIEM: парсинг auth.log и nginx, детект брутфорса, спрея паролей и HTTP-сканирования, HTML-дашборд |
+| [pass-meter](https://github.com/whyisomi/pass-meter) | Веб-проверка пароля (TypeScript): энтропия в браузере + сверка с HIBP по k-anonymity, GitHub Pages |
 
 #### Стек и интересы
 
