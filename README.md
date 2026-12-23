@@ -13,6 +13,6 @@
 
 #### Стек и интересы
 
-Python · asyncio · sockets · SSL/TLS · HTTP · Git · регулярные выражения · энтропия Шеннона
+Python · asyncio · sockets · SSL/TLS · HTTP · Git · HTML · JavaScript · TypeScript
 
 Направления: SOC-аналитика, сетевая безопасность, DevSecOps, автоматизация проверок.
